@@ -1,4 +1,4 @@
-import{j as e}from"./iframe-CGybt5mt.js";import{u as s,M as a}from"./blocks-uR0SENgK.js";import{L as r}from"./tables-CJSuCBRL.js";import"./preload-helper-PPVm8Dsz.js";import"./index-ChwF-TR3.js";function o(n){const t={code:"code",h1:"h1",h2:"h2",p:"p",...s(),...n.components};return e.jsxs(e.Fragment,{children:[e.jsx(a,{title:"Content rules"}),`
+import{j as e}from"./iframe-_90ztAqB.js";import{u as s,M as a}from"./blocks-CPOin0nU.js";import{L as r}from"./tables-DiOfF1W3.js";import"./preload-helper-PPVm8Dsz.js";import"./index-Cf7xDqCB.js";function o(n){const t={code:"code",h1:"h1",h2:"h2",p:"p",...s(),...n.components};return e.jsxs(e.Fragment,{children:[e.jsx(a,{title:"Content rules"}),`
 `,e.jsx(t.h1,{id:"content-rules",children:"Content rules"}),`
 `,e.jsxs(t.p,{children:[`| Rule | Limit |
 |---|---|
