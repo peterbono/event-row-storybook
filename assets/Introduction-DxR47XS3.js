@@ -1,0 +1,3 @@
+import{j as t}from"./iframe-CSjeBwUq.js";import{u as r,M as s}from"./blocks-yIoSFsHI.js";import"./preload-helper-PPVm8Dsz.js";import"./index-BFAWNBkZ.js";function n(o){const e={h1:"h1",p:"p",...r(),...o.components};return t.jsxs(t.Fragment,{children:[t.jsx(s,{title:"Introduction"}),`
+`,t.jsx(e.h1,{id:"event-row",children:"Event row"}),`
+`,t.jsx(e.p,{children:"The event row and its parts for the sportsbook list, built from the phone prototype and the BetMGM tokens exported from Figma. Use the toolbar to switch market (language, currency, odds format, promotions) and phone width."})]})}function c(o={}){const{wrapper:e}={...r(),...o.components};return e?t.jsx(e,{...o,children:t.jsx(n,{...o})}):n(o)}export{c as default};
